@@ -95,7 +95,7 @@ Levantamento inicial em 2026-10-03, antes do deploy:
 - os privilégios visíveis do metastore não incluem `CREATE CATALOG`; a documentação oficial exige esse privilégio para criar os catálogos separados planejados e orienta a Free Edition a usar `workspace.default`;
 - `databricks bundle validate --strict` passou nos targets `dev` e `prod`;
 - não havia navegador ou sessão Databricks aberta disponível para inspeção somente leitura pela interface;
-- 29 skills oficiais Databricks estão presentes no diretório global do Codex, incluindo as centrais para CLI, DABs, descoberta, SQL, Jobs, Pipelines e Unity Catalog. Não há cópia global da skill `vidal-data-engineering`.
+- 29 skills oficiais Databricks estão presentes no diretório global do Codex, incluindo as centrais para CLI, DABs, descoberta, SQL, Jobs, Pipelines e Unity Catalog.
 
 A documentação oficial atual descreve a Free Edition como serverless, sujeita a quotas e com internet de saída restrita a domínios confiáveis. A execução real comprovou acesso de saída ao endpoint do BCB e permissão para criar e gravar nos recursos aprovados.
 
