@@ -8,7 +8,6 @@ Este scaffold define convenções, não uma arquitetura de dados concluída. Con
 
 ## Método e decisões
 
-- Ler `.agents/skills/vidal-data-engineering/SKILL.md` e aplicar seu método. Este arquivo define as regras específicas do Pulso Pix; a skill é reutilizável.
 - Quebrar o trabalho em etapas e executar. Em cada etapa, incluir uma subetapa de decisões somente se houver escolha relevante.
 - Vidal participa ativamente: antes de decidir arquitetura, apresentar 2–3 opções, trade-offs e recomendação; fazer uma pergunta direta e aguardar a escolha. Isso inclui fontes/grão, batch versus streaming, MERGE versus overwrite, histórico, Jobs versus Pipelines, armazenamento, autenticação de deploy e novas tecnologias.
 - Não repetir decisões já aceitas. Detalhes mecânicos, correções triviais e verificações seguem autonomamente. Continuar tarefas independentes enquanto aguarda uma escolha.
@@ -38,7 +37,6 @@ Este scaffold define convenções, não uma arquitetura de dados concluída. Con
 - `docs/mapa-do-projeto.md`: documento central navegável com funcionamento, evolução, decisões e resultados. Evitar `architecture.md` duplicado.
 - `docs/decisoes/`: ADRs curtos, sequenciais, com Título, Status + data/hora, Contexto, Decisão e Consequências positivas/negativas. Contexto inclui opções/trade-offs; Decisão identifica a escolha de Vidal. Usar data real em America/Cuiaba e ISO 8601 com offset; não inventar data ou aprovação.
 - `README.md`: entrada enxuta com propósito, estado, execução e link para o mapa.
-- `.agents/skills/vidal-data-engineering/`: skill no caminho descoberto pelo Codex; evitar uma segunda cópia em `agent/skills/`.
 
 Atualizar o mapa com cada entrega relevante. Distinguir proposto, implementado e validado. ADRs registram decisões, não cada edição. Resultados de entrevista devem incluir condições de medição e limites; não inventar números.
 
