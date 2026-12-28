@@ -51,7 +51,7 @@ jobs:
         run: uv sync --locked --group dev
 
       - name: Instalar Databricks CLI
-        uses: databricks/setup-cli@9230f12203ef173d0b901846f62a55ce997efef7
+        uses: databricks/setup-cli@29d6ef6fff8633171b332ddf59dcf0989cb3c42f
         with:
           version: 1.19.0
 
